@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrendKart - Modern E-Commerce</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+
+<div class="logo">
+TrendKart
+</div>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="nav-icons">
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search Product">
+<i class="fa fa-search"></i>
+</div>
+
+<div class="wishlist-icon">
+<i class="fa-solid fa-heart"></i>
+<span id="wishlist-count">0</span>
+</div>
+
+<div class="cart-icon" id="cart-btn">
+<i class="fa-solid fa-cart-shopping"></i>
+<span id="cart-count">0</span>
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Fashion That Speaks Your Style</h1>
+
+<p>
+Discover premium clothing, electronics and accessories
+with amazing discounts.
+</p>
+
+<button class="hero-btn">
+Shop Now
+</button>
+
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800" alt="">
+</div>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<h2>Shop By Category</h2>
+
+<div class="category-container">
+
+<div class="category-card" data-category="All">
+All
+</div>
+
+<div class="category-card" data-category="Fashion">
+Fashion
+</div>
+
+<div class="category-card" data-category="Electronics">
+Electronics
+</div>
+
+<div class="category-card" data-category="Accessories">
+Accessories
+</div>
+
+</div>
+
+</section>
+
+<!-- Products -->
+
+<section id="products" class="products-section">
+
+<h2>Featured Products</h2>
+
+<div class="products-container" id="products-container">
+
+<!-- JS Products -->
+
+</div>
+
+</section>
+
+<!-- Cart Sidebar -->
+
+<div class="cart-sidebar" id="cart-sidebar">
+
+<div class="cart-header">
+
+<h3>Your Cart</h3>
+
+<button id="close-cart">
+<i class="fa fa-times"></i>
+</button>
+
+</div>
+
+<div id="cart-items">
+
+</div>
+
+<div class="cart-footer">
+
+<h4>
+Total:
+₹ <span id="cart-total">0</span>
+</h4>
+
+<button class="checkout-btn">
+Checkout
+</button>
+
+</div>
+
+</div>
+
+<!-- Reviews -->
+
+<section class="reviews" id="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="review-container">
+
+<div class="review-card">
+⭐⭐⭐⭐⭐
+<p>
+Amazing shopping experience.
+</p>
+<h4>Priya</h4>
+</div>
+
+<div class="review-card">
+⭐⭐⭐⭐⭐
+<p>
+Loved the design and products.
+</p>
+<h4>Rahul</h4>
+</div>
+
+<div class="review-card">
+⭐⭐⭐⭐⭐
+<p>
+Fast and responsive website.
+</p>
+<h4>Anjali</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- Newsletter -->
+
+<section class="newsletter">
+
+<h2>Subscribe For Updates</h2>
+
+<input type="email" placeholder="Enter Email">
+
+<button>
+Subscribe
+</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="contact">
+
+<h3>TrendKart</h3>
+
+<p>
+Built with HTML, CSS & JavaScript
+</p>
+
+<div class="footer-icons">
+
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-twitter"></i>
+
+</div>
+
+</footer>
+
+<!-- Toast -->
+
+<div id="toast">
+Added To Cart
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
